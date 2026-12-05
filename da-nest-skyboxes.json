@@ -14,6 +14,19 @@
                 "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nz.png"
             ],
             "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/odland.png"
+        },
+        {
+            "id": "simons-town",
+            "name": "Simons Town",
+            "cubemapFaceUrls": [
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/px.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nx.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/py.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/ny.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/pz.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nz.png"
+            ],
+            "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/simons-town.png"
         }
     ]
 }
