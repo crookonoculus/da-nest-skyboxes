@@ -6,28 +6,28 @@
       "id": "odland",
       "name": "OdLand",
       "cubemapFaceUrls": [
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/px.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nx.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/py.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/ny.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/pz.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nz.png?v=nest-colorfix-20261206-1"
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/odland/nest-colorfix-20261206-1"
       ],
-      "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/\thumbnails/odland.png?v=nest-colorfix-20261206-1",
+      "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/odland.png?v=nest-colorfix-20261206-1",
       "colorSettingsBaked": false
     },
     {
       "id": "simons-town",
       "name": "Simons Town",
       "cubemapFaceUrls": [
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/px.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nx.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/py.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/ny.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/pz.png?v=nest-colorfix-20261206-1",
-        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nz.png?v=nest-colorfix-20261206-1"
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nest-colorfix-20261206-1",
+        "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/simons-town/nest-colorfix-20261206-1"
       ],
-      "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/\thumbnails/simons-town.png?v=nest-colorfix-20261206-1",
+      "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/simons-town.png?v=nest-colorfix-20261206-1",
       "colorSettingsBaked": false
     }
   ]
