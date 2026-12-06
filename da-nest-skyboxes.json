@@ -85,6 +85,20 @@
             ],
             "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/cloudy-night.png",
             "colorSettingsBaked": false
+        },
+        {
+            "id": "city-mid-day",
+            "name": "City Mid Day",
+            "cubemapFaceUrls": [
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/city-mid-day/px.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/city-mid-day/nx.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/city-mid-day/py.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/city-mid-day/ny.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/city-mid-day/pz.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/city-mid-day/nz.png"
+            ],
+            "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/city-mid-day.png",
+            "colorSettingsBaked": false
         }
     ]
 }
