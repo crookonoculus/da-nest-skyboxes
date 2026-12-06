@@ -127,6 +127,20 @@
             ],
             "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/fire-hills.png",
             "colorSettingsBaked": false
+        },
+        {
+            "id": "foul-swamp",
+            "name": "Foul Swamp",
+            "cubemapFaceUrls": [
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/foul-swamp/px.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/foul-swamp/nx.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/foul-swamp/py.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/foul-swamp/ny.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/foul-swamp/pz.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/foul-swamp/nz.png"
+            ],
+            "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/foul-swamp.png",
+            "colorSettingsBaked": false
         }
     ]
 }
