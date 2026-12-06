@@ -113,6 +113,20 @@
             ],
             "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/cloudy-mountains.png",
             "colorSettingsBaked": false
+        },
+        {
+            "id": "fire-hills",
+            "name": "Fire Hills",
+            "cubemapFaceUrls": [
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/fire-hills/px.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/fire-hills/nx.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/fire-hills/py.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/fire-hills/ny.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/fire-hills/pz.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/fire-hills/nz.png"
+            ],
+            "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/fire-hills.png",
+            "colorSettingsBaked": false
         }
     ]
 }
