@@ -141,6 +141,20 @@
             ],
             "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/foul-swamp.png",
             "colorSettingsBaked": false
+        },
+        {
+            "id": "blue-lagoon",
+            "name": "Blue Lagoon",
+            "cubemapFaceUrls": [
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/blue-lagoon/px.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/blue-lagoon/nx.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/blue-lagoon/py.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/blue-lagoon/ny.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/blue-lagoon/pz.png",
+                "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/skyboxes/blue-lagoon/nz.png"
+            ],
+            "thumbnailUrl": "https://raw.githubusercontent.com/crookonoculus/da-nest-skyboxes/main/thumbnails/blue-lagoon.png",
+            "colorSettingsBaked": false
         }
     ]
 }
